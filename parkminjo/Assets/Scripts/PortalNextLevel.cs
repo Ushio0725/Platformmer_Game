@@ -20,6 +20,7 @@ public class PortalNextLevel : MonoBehaviour
         {
             SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex + 1);            
         }
+  
     }
 
      private void OnTriggerEnter2D(Collider2D collision)
